@@ -606,16 +606,12 @@ Dúvidas? Verifique:
 # 1. Clone
 git clone https://github.com/CodeSensor-PI/terraform-infra.git
 
-# 2. Configure
-cp terraform.tfvars.example terraform.tfvars
-# Edite terraform.tfvars
-
-# 3. Deploy
+# 2. Deploy
 terraform init
 terraform plan
 terraform apply
 
-# 4. Pronto!
+# 3. Pronto!
 terraform output nginx_public_ip
 ```
 
